@@ -1,2 +1,3 @@
-*.h linguist-language=C++
 *.ino linguist-language=C++
+*.h linguist-language=C++
+*.c linguist-language=C++
